@@ -1,19 +1,19 @@
 # Ticket Management System
 
-## 📌 Description
+## Description
 A full-stack ticket management system where users can submit issues.
 
-## 🛠 Tech Stack
+## Tech Stack
 - Frontend: React
 - Backend: Spring Boot
 - Database: MySQL
 
-## 🚀 Features
+## Features
 - Submit ticket (title + description)
 - Stores data in database
 - Success message after submission
 
-## ▶️ How to Run
+## How to Run
 
 ### Backend
 1. Open Spring Boot project
